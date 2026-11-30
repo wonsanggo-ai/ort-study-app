@@ -1,0 +1,19 @@
+{
+  "name": "리나의 영어교실",
+  "short_name": "리나의 영어교실",
+  "description": "리나의 태블릿 영어 원서 학습 · 원어민 책 읽어주기 · S펜 필기 · 초2 맞춤 단어장",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#faf8f5",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
