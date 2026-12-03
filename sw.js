@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ort-study-v25';
+const CACHE_NAME = 'ort-study-v26';
 const STATIC_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
