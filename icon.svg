@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd6e7"/>
+      <stop offset="100%" stop-color="#fff1c1"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c3a21"/>
+      <stop offset="100%" stop-color="#3e2412"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Rounded Pastel Background -->
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- Cute Pigtails (Left & Right) -->
+  <circle cx="106" cy="252" r="56" fill="url(#hair)"/>
+  <circle cx="406" cy="252" r="56" fill="url(#hair)"/>
+
+  <!-- Hair Ribbons (Pink & Coral) -->
+  <ellipse cx="144" cy="214" rx="22" ry="14" transform="rotate(-30 144 214)" fill="#ff6b9d"/>
+  <ellipse cx="368" cy="214" rx="22" ry="14" transform="rotate(30 368 214)" fill="#ff6b9d"/>
+  <circle cx="152" cy="220" r="9" fill="#ff3b7f"/>
+  <circle cx="360" cy="220" r="9" fill="#ff3b7f"/>
+
+  <!-- Back Hair -->
+  <circle cx="256" cy="252" r="142" fill="url(#hair)"/>
+
+  <!-- Cute Shirt Collar -->
+  <path d="M160 442 C170 388, 212 372, 256 372 C300 372, 342 388, 352 442 Z" fill="#ff85a2"/>
+  <path d="M224 374 L256 410 L288 374 Z" fill="#ffffff"/>
+
+  <!-- Ears -->
+  <circle cx="128" cy="278" r="24" fill="#ffe0c2"/>
+  <circle cx="384" cy="278" r="24" fill="#ffe0c2"/>
+
+  <!-- Face -->
+  <ellipse cx="256" cy="276" rx="126" ry="118" fill="#ffe5cc"/>
+
+  <!-- Cute Bangs -->
+  <path d="M128 258 C132 162, 188 122, 256 122 C324 122, 380 162, 384 258 C356 226, 330 212, 304 228 C294 202, 272 192, 256 218 C240 192, 218 202, 208 228 C182 212, 156 226, 128 258 Z" fill="url(#hair)"/>
+
+  <!-- Sparkly Eyes -->
+  <circle cx="206" cy="282" r="18" fill="#2b1b12"/>
+  <circle cx="306" cy="282" r="18" fill="#2b1b12"/>
+  <!-- Eye Highlights -->
+  <circle cx="212" cy="275" r="6.5" fill="#ffffff"/>
+  <circle cx="312" cy="275" r="6.5" fill="#ffffff"/>
+  <circle cx="200" cy="288" r="3" fill="#ffffff"/>
+  <circle cx="300" cy="288" r="3" fill="#ffffff"/>
+
+  <!-- Cute Eyebrows -->
+  <path d="M186 252 Q206 242 224 252" fill="none" stroke="#4a2c17" stroke-width="6" stroke-linecap="round"/>
+  <path d="M288 252 Q306 242 326 252" fill="none" stroke="#4a2c17" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Rosy Cheeks -->
+  <ellipse cx="174" cy="312" rx="22" ry="13" fill="#ff8fab" opacity="0.65"/>
+  <ellipse cx="338" cy="312" rx="22" ry="13" fill="#ff8fab" opacity="0.65"/>
+
+  <!-- Cute Tiny Nose -->
+  <path d="M252 302 Q256 308 260 302" fill="none" stroke="#d99a73" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Happy Smile -->
+  <path d="M224 328 Q256 362 288 328" fill="#ff6b8b" stroke="#8c2d42" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 336 Q256 346 276 336" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Little Star Sparkle -->
+  <path d="M412 106 L418 122 L434 128 L418 134 L412 150 L406 134 L390 128 L406 122 Z" fill="#fbbf24"/>
+</svg>
